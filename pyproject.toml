@@ -1,0 +1,10 @@
+[project]
+name = "aquadreamsdashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "boto3>=1.40.76",
+    "streamlit>=1.51.0",
+]
